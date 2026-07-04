@@ -1,0 +1,147 @@
+{
+  "shape": [
+    10000,
+    10
+  ],
+  "columns": [
+    "demand",
+    "stock",
+    "competitor_price",
+    "season",
+    "day_of_week",
+    "hour",
+    "customer_rating",
+    "discount_pct",
+    "historical_sales",
+    "price"
+  ],
+  "dtypes": {
+    "demand": "int64",
+    "stock": "int64",
+    "competitor_price": "float64",
+    "season": "object",
+    "day_of_week": "int64",
+    "hour": "int64",
+    "customer_rating": "float64",
+    "discount_pct": "int64",
+    "historical_sales": "int64",
+    "price": "float64"
+  },
+  "missing": {
+    "demand": 0,
+    "stock": 0,
+    "competitor_price": 0,
+    "season": 0,
+    "day_of_week": 0,
+    "hour": 0,
+    "customer_rating": 0,
+    "discount_pct": 0,
+    "historical_sales": 0,
+    "price": 0
+  },
+  "missing_pct": {
+    "demand": 0.0,
+    "stock": 0.0,
+    "competitor_price": 0.0,
+    "season": 0.0,
+    "day_of_week": 0.0,
+    "hour": 0.0,
+    "customer_rating": 0.0,
+    "discount_pct": 0.0,
+    "historical_sales": 0.0,
+    "price": 0.0
+  },
+  "duplicates": 0,
+  "describe": {
+    "demand": {
+      "count": 10000.0,
+      "mean": 101.274,
+      "std": 57.688,
+      "min": 1.0,
+      "25%": 51.0,
+      "50%": 102.0,
+      "75%": 151.0,
+      "max": 200.0
+    },
+    "stock": {
+      "count": 10000.0,
+      "mean": 250.99,
+      "std": 142.99,
+      "min": 5.0,
+      "25%": 126.0,
+      "50%": 253.0,
+      "75%": 373.0,
+      "max": 500.0
+    },
+    "competitor_price": {
+      "count": 10000.0,
+      "mean": 159.504,
+      "std": 80.711,
+      "min": 20.0,
+      "25%": 89.268,
+      "50%": 159.34,
+      "75%": 228.678,
+      "max": 299.97
+    },
+    "day_of_week": {
+      "count": 10000.0,
+      "mean": 3.025,
+      "std": 2.007,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 3.0,
+      "75%": 5.0,
+      "max": 6.0
+    },
+    "hour": {
+      "count": 10000.0,
+      "mean": 11.5,
+      "std": 6.992,
+      "min": 0.0,
+      "25%": 5.0,
+      "50%": 11.0,
+      "75%": 18.0,
+      "max": 23.0
+    },
+    "customer_rating": {
+      "count": 10000.0,
+      "mean": 3.012,
+      "std": 1.158,
+      "min": 1.0,
+      "25%": 2.01,
+      "50%": 3.01,
+      "75%": 4.02,
+      "max": 5.0
+    },
+    "discount_pct": {
+      "count": 10000.0,
+      "mean": 14.875,
+      "std": 9.959,
+      "min": 0.0,
+      "25%": 5.0,
+      "50%": 15.0,
+      "75%": 25.0,
+      "max": 30.0
+    },
+    "historical_sales": {
+      "count": 10000.0,
+      "mean": 1002.756,
+      "std": 578.974,
+      "min": 10.0,
+      "25%": 503.0,
+      "50%": 999.5,
+      "75%": 1516.0,
+      "max": 2000.0
+    },
+    "price": {
+      "count": 10000.0,
+      "mean": 200.114,
+      "std": 81.073,
+      "min": 10.48,
+      "25%": 133.392,
+      "50%": 200.13,
+      "75%": 266.955,
+      "max": 390.28
+    }
+  }
+}

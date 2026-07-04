@@ -1,0 +1,66 @@
+{
+  "best_model": "Linear Regression",
+  "features": [
+    "demand",
+    "stock",
+    "competitor_price",
+    "season_enc",
+    "day_of_week",
+    "hour",
+    "customer_rating",
+    "discount_pct",
+    "historical_sales",
+    "demand_stock_ratio",
+    "competitor_gap",
+    "sales_velocity",
+    "discount_impact",
+    "demand_x_rating",
+    "stock_hour_interact"
+  ],
+  "tuned_r2": 1.0,
+  "tuned_mae": 0.0,
+  "tuned_rmse": 0.0,
+  "season_classes": [
+    "Autumn",
+    "Spring",
+    "Summer",
+    "Winter"
+  ],
+  "model_comparison": [
+    {
+      "Model": "Linear Regression",
+      "MAE": 7.37472305445408e-14,
+      "MSE": 8.633546182228424e-27,
+      "RMSE": 9.291687781145265e-14,
+      "R\u00b2": 1.0
+    },
+    {
+      "Model": "Extra Trees",
+      "MAE": 0.740769999999998,
+      "MSE": 1.500889076937508,
+      "RMSE": 1.22510778176351,
+      "R\u00b2": 0.9997716028815562
+    },
+    {
+      "Model": "Random Forest",
+      "MAE": 0.8398277500000058,
+      "MSE": 1.8980001933500354,
+      "RMSE": 1.377679278115932,
+      "R\u00b2": 0.999711172676497
+    },
+    {
+      "Model": "XGBoost",
+      "MAE": 1.0658709737014773,
+      "MSE": 1.977832043495391,
+      "RMSE": 1.4063541671625222,
+      "R\u00b2": 0.999699024300702
+    },
+    {
+      "Model": "Gradient Boosting",
+      "MAE": 1.6690733292188957,
+      "MSE": 4.4560558275578765,
+      "RMSE": 2.1109371917605406,
+      "R\u00b2": 0.9993219017139392
+    }
+  ]
+}
